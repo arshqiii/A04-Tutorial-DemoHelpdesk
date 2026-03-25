@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Campus Helpdesk</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <header class="page-header">
+        <div>
+          <h1>Campus Helpdesk</h1>
+        </div>
+        <div id="api-status" class="status-pill">Checking API...</div>
+      </header>
+
+      <section class="summary-grid">
+        <article class="summary-card">
+          <span class="summary-label">Open</span>
+          <strong id="summary-open">0</strong>
+        </article>
+        <article class="summary-card">
+          <span class="summary-label">In Progress</span>
+          <strong id="summary-in-progress">0</strong>
+        </article>
+        <article class="summary-card">
+          <span class="summary-label">Resolved</span>
+          <strong id="summary-resolved">0</strong>
+        </article>
+      </section>
+
+      <section class="panel">
+        <h2>Create Ticket</h2>
+        <form id="ticket-form" class="ticket-form">
+          <label>
+            <span>Title</span>
+            <input id="title" name="title" type="text" required />
+          </label>
+          <label>
+            <span>Reporter Name</span>
+            <input id="reporterName" name="reporterName" type="text" required />
+          </label>
+          <label>
+            <span>Department</span>
+            <select id="departmentId" name="departmentId" required></select>
+          </label>
+          <label>
+            <span>Priority</span>
+            <select id="priority" name="priority">
+              <option value="low">Low</option>
+              <option value="medium" selected>Medium</option>
+              <option value="high">High</option>
+            </select>
+          </label>
+          <label class="full-width">
+            <span>Description</span>
+            <textarea id="description" name="description" rows="4"></textarea>
+          </label>
+          <div class="form-actions">
+            <button type="submit">Create Ticket</button>
+            <p id="form-message" class="form-message"></p>
+          </div>
+        </form>
+      </section>
+
+      <section class="panel">
+        <div class="panel-heading">
+          <h2>Tickets</h2>
+          <button id="refresh-button" type="button">Refresh</button>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>ID</th>
+                <th>Title</th>
+                <th>Department</th>
+                <th>Reporter</th>
+                <th>Priority</th>
+                <th>Status</th>
+                <th>Created At</th>
+                <th>Update</th>
+              </tr>
+            </thead>
+            <tbody id="tickets-body"></tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <script src="/static/app.js" type="module"></script>
+  </body>
+</html>
