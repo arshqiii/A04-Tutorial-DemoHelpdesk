@@ -6,7 +6,7 @@ colorama==0.4.6
 Flask==3.0.3
 googleapis-common-protos==1.73.1
 idna==3.11
-importlib_metadata==8.7.1
+importlib_metadata==9.0.0
 itsdangerous==2.2.0
 Jinja2==3.1.6
 MarkupSafe==3.0.3
@@ -24,7 +24,7 @@ opentelemetry-semantic-conventions==0.61b0
 opentelemetry-util-http==0.61b0
 packaging==26.0
 prometheus_client==0.24.1
-protobuf==6.33.6
+protobuf==7.34.1
 psycopg==3.2.1
 psycopg-binary==3.2.1
 requests==2.33.0
@@ -32,5 +32,5 @@ typing_extensions==4.15.0
 tzdata==2025.3
 urllib3==2.6.3
 Werkzeug==3.1.7
-wrapt==1.17.3
+wrapt==2.1.2
 zipp==3.23.0
